@@ -1,5 +1,4 @@
 node_modules/
-.env
 *.csv
 health_log.json
 server.js.bak
@@ -17,3 +16,8 @@ vetraj_medicines.json
 vetraj_prescriptions.json
 vetraj_categories.json
 vetraj_api_keys.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
